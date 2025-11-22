@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUS Inc... Ads</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><i class="fas fa-store"></i>Shop NUS Inc...</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-outline" id="searchToggle">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="btn btn-primary" id="advertiseBtn">
+                    <i class="fas fa-bullhorn"></i> Advertise Now
+                </button>
+            </div>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div id="searchOverlay" class="search-overlay">
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search products, services, businesses...">
+            <button id="closeSearch" class="close-search">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Boost Your Business with <span class="highlight">Professional Advertising</span></h1>
+                <p class="hero-subtitle">Reach millions of potential customers and grow your business with our powerful advertising platform</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>50K+</h3>
+                        <p>Businesses</p>
+                    </div>
+                    <div class="stat">
+                        <h3>2M+</h3>
+                        <p>Customers</p>
+                    </div>
+                    <div class="stat">
+                        <h3>95%</h3>
+                        <p>Satisfaction</p>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-large" id="getStartedBtn">
+                        <i class="fas fa-rocket"></i> Get Started Free
+                    </button>
+                    <button class="btn btn-secondary btn-large" id="watchDemoBtn">
+                        <i class="fas fa-play"></i> Watch Demo
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="card product-card">
+                        <img src="images/WeBine Logo.jpg" alt="Product">
+                        <div class="card-content">
+                            <h4>Advertise on WeBine</h4>
+                            <p>Le.199.99</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h4>Design Services</h4>
+                        <p>Professional branding and design</p>
+                    </div>
+                    <div class="card business-card">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Business">
+                        <div class="business-info">
+                            <h4>Tech Solutions Inc.</h4>
+                            <p>★★★★★ (128 reviews)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <p>Discover amazing products from trusted businesses</p>
+            </div>
+            <div class="products-filter">
+                <button class="filter-btn active" data-filter="all">Computers</button>
+                <button class="filter-btn" data-filter="electronics">Smart Phone</button>
+                <button class="filter-btn" data-filter="fashion">Mobile Money</button>
+                <button class="filter-btn" data-filter="home">WB-Money</button>
+                <button class="filter-btn" data-filter="sports">Bi-Lingual</button>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded dynamically -->
+            </div>
+            <div class="section-footer">
+                <button class="btn btn-outline" id="loadMoreProducts">
+                    <i class="fas fa-redo"></i> Load More Products
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advertising Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Services Department</h2>
+                <p>Choose the Services Paln Suitable for your business</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-plan">
+                    <div class="plan-header">
+                        <h3>Computer Services</h3>
+                        <div class="price">Le.150<span>/month</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i>Desktop Publishing</li>
+                        <li><i class="fas fa-check"></i>Graphic Designs</li>
+                        <li><i class="fas fa-check"></i>Hardware Services</li>
+                        <li><i class="fas fa-check"></i>Software Services</li>
+                        <li><i class="fas fa-times"></i>Tutoring & Training Services</li>
+                        <li><i class="fas fa-times"></i>Web Services</li>
+                        <li><i class="fas fa-times"></i>Logistic Services</li>
+                        <li><i class="fas fa-check"></i>General Services</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">Get Started</button>
+                </div>
+                <div class="service-plan featured">
+                    <div class="plan-badge">StudPlus</div>
+                    <div class="plan-header">
+                        <h3>Bi-Lingual Services</h3>
+                        <div class="price">Le.100<span>/month</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Transactions</li>
+                        <li><i class="fas fa-check"></i> Reviewing & Editing</li>
+                        <li><i class="fas fa-check"></i> Tutoring/Training</li>
+                        <li><i class="fas fa-check"></i> Typing & Designing</li>
+                        <li><i class="fas fa-times"></i> Applications</li>
+                    </ul>
+                    <button class="btn btn-primary btn-full">Get Started</button>
+                </div>
+                <div class="service-plan">
+                    <div class="plan-header">
+                        <h3>Finance Service</h3>
+                        <div class="price">Le.200<span>/month</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Orange Money-Local</li>
+                        <li><i class="fas fa-check"></i> Afrimoney-Local</li>
+                        <li><i class="fas fa-check"></i> WB-Money Local+Regional+International</li>
+                        <li><i class="fas fa-check"></i> Exchange Rate-Regional</li>
+                        <li><i class="fas fa-check"></i> Exchange Rate-International</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Showcase -->
+    <section class="business-showcase">
+        <div class="container">
+            <div class="showcase-content">
+                <div class="showcase-text">
+                    <h2>Showcase Your Business to Millions</h2>
+                    <p>Join tens of successful businesses that trust Shop NUS Inc... to reach new customers and grow their brand.</p>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <h4>Real-time Analytics</h4>
+                                <p>Track your ad performance and customer engagement</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <div>
+                                <h4>Mobile Optimized</h4>
+                                <p>Reach customers on any device, anywhere</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Secure Platform</h4>
+                                <p>Your data and transactions are protected</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="showcase-visual">
+                    <div class="analytics-dashboard">
+                        <div class="dashboard-header">
+                            <h4>Business Dashboard</h4>
+                            <span class="live-badge">Live</span>
+                        </div>
+                        <div class="metrics">
+                            <div class="metric">
+                                <span class="metric-value">1,284</span>
+                                <span class="metric-label">Views Today</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">47</span>
+                                <span class="metric-label">New Leads</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">Le.2,847</span>
+                                <span class="metric-label">Revenue</span>
+                            </div>
+                        </div>
+                        <div class="chart-placeholder">
+                            <div class="chart-bar" style="height: 60%"></div>
+                            <div class="chart-bar" style="height: 80%"></div>
+                            <div class="chart-bar" style="height: 45%"></div>
+                            <div class="chart-bar" style="height: 90%"></div>
+                            <div class="chart-bar" style="height: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Success Stories</h2>
+                <p>See what our clients say about their experience</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <!-- Testimonials will be loaded dynamically -->
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn" id="prevTestimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slider-btn" id="nextTestimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Ready to Grow Your Business?</h2>
+                    <p>Contact us today and let's discuss how we can help you reach more customers.</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+232 (76) 436-811/+232 (80) 422-698</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>aminemohamedjalloh@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>No. 2e Rokupa Estate, Rokupa<br>Freetown, Sierra Leone</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="advertisingForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="business" placeholder="Business Name" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" required>
+                                <option value="">Select Service</option>
+                                <option value="basic">Computer Services</option>
+                                <option value="professional">Bi-Lingual Services</option>
+                                <option value="enterprise">Finance Services</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Tell us about your business needs..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3><i class="fas fa-store"></i>Shop NUS Inc...</h3>
+                    </div>
+                    <p>Helping businesses grow through very cost effective business services.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Product Advertising</a></li>
+                        <li><a href="#">Business Listings</a></li>
+                        <li><a href="#">Social Media Ads</a></li>
+                        <li><a href="#">SEO Optimization</a></li>
+                        <li><a href="#">Analytics & Reports</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get updates on new features and offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Shop NUS Inc... All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalContent">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
